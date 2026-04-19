@@ -287,9 +287,9 @@ class ShoppingCart {
             // Si tiene link de Mercado Pago, abrirlo
             window.open(productLink, '_blank');
         } else {
-            // Si no tiene link, enviar por WhatsApp
+            // Si no tiene link, enviar por WhatsApp con el NUEVO NÚMERO
             const message = `Hola Glam Beauty, me interesa comprar: ${product} - $${price}. ¿Podrían darme más información?`;
-            const whatsappUrl = `https://wa.me/5215610420787?text=${encodeURIComponent(message)}`;
+            const whatsappUrl = `https://wa.me/5215521006445?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         }
     }
@@ -313,7 +313,8 @@ class ShoppingCart {
         message += `📦 ¿Podrían darme información sobre el envío y formas de pago?%0A%0A`;
         message += `¡Gracias! 💖`;
         
-        const whatsappUrl = `https://wa.me/5215610420787?text=${message}`;
+        // WhatsApp con el NUEVO NÚMERO
+        const whatsappUrl = `https://wa.me/5215521006445?text=${message}`;
         window.open(whatsappUrl, '_blank');
         this.closeCart();
     }
